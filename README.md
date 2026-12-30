@@ -1,8 +1,5 @@
 # 👋 Hey, world! I'm Rafie! 🌟🚀
 
-💻 Estudante de Ciência da Computação | 
-🎨 Designer de Interiores & Ilustradora
-
 Sou apaixonada por aprender coisas novas e juntar criatividade com tecnologia.  
 Curiosa, criativa e sempre buscando melhorar no que faço
 
